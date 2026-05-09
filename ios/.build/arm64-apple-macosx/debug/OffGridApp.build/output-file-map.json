@@ -1,0 +1,96 @@
+{
+  "": {
+    "swift-dependencies": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/primary.swiftdeps"
+  },
+  "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/OffGrid/Models/Contact.swift": {
+    "dependencies": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/Contact.d",
+    "object": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/Contact.swift.o",
+    "swiftmodule": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/Contact~partial.swiftmodule",
+    "swift-dependencies": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/Contact.swiftdeps",
+    "diagnostics": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/Contact.dia"
+  },
+  "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/OffGrid/Models/Message.swift": {
+    "dependencies": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/Message.d",
+    "object": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/Message.swift.o",
+    "swiftmodule": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/Message~partial.swiftmodule",
+    "swift-dependencies": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/Message.swiftdeps",
+    "diagnostics": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/Message.dia"
+  },
+  "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/OffGrid/Networking/RelayClient.swift": {
+    "dependencies": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/RelayClient.d",
+    "object": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/RelayClient.swift.o",
+    "swiftmodule": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/RelayClient~partial.swiftmodule",
+    "swift-dependencies": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/RelayClient.swiftdeps",
+    "diagnostics": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/RelayClient.dia"
+  },
+  "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/OffGrid/OffGridApp.swift": {
+    "dependencies": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/OffGridApp.d",
+    "object": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/OffGridApp.swift.o",
+    "swiftmodule": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/OffGridApp~partial.swiftmodule",
+    "swift-dependencies": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/OffGridApp.swiftdeps",
+    "diagnostics": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/OffGridApp.dia"
+  },
+  "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/OffGrid/Storage/AppState.swift": {
+    "dependencies": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/AppState.d",
+    "object": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/AppState.swift.o",
+    "swiftmodule": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/AppState~partial.swiftmodule",
+    "swift-dependencies": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/AppState.swiftdeps",
+    "diagnostics": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/AppState.dia"
+  },
+  "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/OffGrid/Views/ChatView.swift": {
+    "dependencies": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/ChatView.d",
+    "object": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/ChatView.swift.o",
+    "swiftmodule": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/ChatView~partial.swiftmodule",
+    "swift-dependencies": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/ChatView.swiftdeps",
+    "diagnostics": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/ChatView.dia"
+  },
+  "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/OffGrid/Views/DebugView.swift": {
+    "dependencies": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/DebugView.d",
+    "object": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/DebugView.swift.o",
+    "swiftmodule": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/DebugView~partial.swiftmodule",
+    "swift-dependencies": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/DebugView.swiftdeps",
+    "diagnostics": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/DebugView.dia"
+  },
+  "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/OffGrid/Views/FieldTheme.swift": {
+    "dependencies": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/FieldTheme.d",
+    "object": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/FieldTheme.swift.o",
+    "swiftmodule": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/FieldTheme~partial.swiftmodule",
+    "swift-dependencies": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/FieldTheme.swiftdeps",
+    "diagnostics": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/FieldTheme.dia"
+  },
+  "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/OffGrid/Views/PairingView.swift": {
+    "dependencies": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/PairingView.d",
+    "object": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/PairingView.swift.o",
+    "swiftmodule": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/PairingView~partial.swiftmodule",
+    "swift-dependencies": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/PairingView.swiftdeps",
+    "diagnostics": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/PairingView.dia"
+  },
+  "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/OffGrid/Views/QRScannerView.swift": {
+    "dependencies": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/QRScannerView.d",
+    "object": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/QRScannerView.swift.o",
+    "swiftmodule": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/QRScannerView~partial.swiftmodule",
+    "swift-dependencies": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/QRScannerView.swiftdeps",
+    "diagnostics": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/QRScannerView.dia"
+  },
+  "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/OffGrid/Views/RootView.swift": {
+    "dependencies": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/RootView.d",
+    "object": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/RootView.swift.o",
+    "swiftmodule": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/RootView~partial.swiftmodule",
+    "swift-dependencies": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/RootView.swiftdeps",
+    "diagnostics": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/RootView.dia"
+  },
+  "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/OffGrid/Views/VisualSystem.swift": {
+    "dependencies": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/VisualSystem.d",
+    "object": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/VisualSystem.swift.o",
+    "swiftmodule": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/VisualSystem~partial.swiftmodule",
+    "swift-dependencies": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/VisualSystem.swiftdeps",
+    "diagnostics": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/VisualSystem.dia"
+  },
+  "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/OffGrid/Views/iOSRootView.swift": {
+    "dependencies": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/iOSRootView.d",
+    "object": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/iOSRootView.swift.o",
+    "swiftmodule": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/iOSRootView~partial.swiftmodule",
+    "swift-dependencies": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/iOSRootView.swiftdeps",
+    "diagnostics": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridApp.build/iOSRootView.dia"
+  }
+}

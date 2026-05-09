@@ -1,0 +1,55 @@
+name: OffGrid
+options:
+  bundleIdPrefix: edu.brown.offgrid
+  deploymentTarget:
+    iOS: "16.0"
+  createIntermediateGroups: true
+
+packages:
+  OffGridCrypto:
+    path: OffGridCryptoPackage
+
+schemes:
+  OffGrid:
+    build:
+      targets:
+        OffGrid: all
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - OffGridTests
+
+targets:
+  OffGrid:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources:
+      - path: OffGrid
+    dependencies:
+      - package: OffGridCrypto
+        product: OffGridCrypto
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: edu.brown.offgrid.app
+        INFOPLIST_FILE: OffGrid/Info.plist
+        SWIFT_VERSION: "5.9"
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: ""
+
+  OffGridTests:
+    type: bundle.unit-test
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources:
+      - path: OffGridTests
+    dependencies:
+      - target: OffGrid
+      - package: OffGridCrypto
+        product: OffGridCrypto
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: edu.brown.offgrid.tests
+        SWIFT_VERSION: "5.9"

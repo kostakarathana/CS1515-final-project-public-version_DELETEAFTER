@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridCrypto.build/primary.swiftdeps"
+  },
+  "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/OffGridCryptoPackage/Sources/OffGridCrypto/OffGridCrypto.swift": {
+    "dependencies": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridCrypto.build/OffGridCrypto.d",
+    "object": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridCrypto.build/OffGridCrypto.swift.o",
+    "swiftmodule": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridCrypto.build/OffGridCrypto~partial.swiftmodule",
+    "swift-dependencies": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridCrypto.build/OffGridCrypto.swiftdeps",
+    "diagnostics": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridCrypto.build/OffGridCrypto.dia"
+  }
+}

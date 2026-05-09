@@ -1,0 +1,26 @@
+{
+  "": {
+    "swift-dependencies": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridCryptoTests.build/primary.swiftdeps"
+  },
+  "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/OffGridTests/OffGridCryptoTests.swift": {
+    "dependencies": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridCryptoTests.build/OffGridCryptoTests.d",
+    "object": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridCryptoTests.build/OffGridCryptoTests.swift.o",
+    "swiftmodule": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridCryptoTests.build/OffGridCryptoTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridCryptoTests.build/OffGridCryptoTests.swiftdeps",
+    "diagnostics": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridCryptoTests.build/OffGridCryptoTests.dia"
+  },
+  "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/OffGridTests/TestVectorTests.swift": {
+    "dependencies": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridCryptoTests.build/TestVectorTests.d",
+    "object": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridCryptoTests.build/TestVectorTests.swift.o",
+    "swiftmodule": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridCryptoTests.build/TestVectorTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridCryptoTests.build/TestVectorTests.swiftdeps",
+    "diagnostics": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridCryptoTests.build/TestVectorTests.dia"
+  },
+  "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridCryptoTests.build/DerivedSources/resource_bundle_accessor.swift": {
+    "dependencies": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridCryptoTests.build/resource_bundle_accessor.d",
+    "object": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridCryptoTests.build/resource_bundle_accessor.swift.o",
+    "swiftmodule": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridCryptoTests.build/resource_bundle_accessor~partial.swiftmodule",
+    "swift-dependencies": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridCryptoTests.build/resource_bundle_accessor.swiftdeps",
+    "diagnostics": "/Users/kostakarathanasopoulos/Personal/Projects/CS1515-final-project-public-version_DELETE/ios/.build/arm64-apple-macosx/debug/OffGridCryptoTests.build/resource_bundle_accessor.dia"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "vectors": [
+    {
+      "name": "basic_hello",
+      "pairing_seed": "AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8=",
+      "derived_key": "RB+8lB6hz4Up9NctjcOKH1dwTQy8mE3cyILPhBTW4DE=",
+      "nonce": "AAAAAAAAAAAAAAAA",
+      "associated_data": "aWQ9dmVjdG9yLTAwMQpmcm9tPWFsaWNlCnRvPWJvYgp0aW1lc3RhbXA9MjAyNi0wNC0yMFQxMjowMDowMFo=",
+      "plaintext": "aGVsbG8=",
+      "ciphertext": "EQz0Y2R0dEZOf581TAsIZQ9agmU+"
+    },
+    {
+      "name": "empty_plaintext",
+      "pairing_seed": "//////////////////////////////////////////8=",
+      "derived_key": "S1o2UfiawzhI5nzqYaGqL+/q5Co8QFEFmfbSG7oiYts=",
+      "nonce": "AQEBAQEBAQEBAQEB",
+      "associated_data": "aWQ9dmVjdG9yLTAwMgpmcm9tPWFsaWNlCnRvPWJvYgp0aW1lc3RhbXA9MjAyNi0wNC0yMFQxMjowMDowMVo=",
+      "plaintext": "",
+      "ciphertext": "p196MtuJ0XTjWP7cL8ZgFw=="
+    },
+    {
+      "name": "longer_message",
+      "pairing_seed": "q6urq6urq6urq6urq6urq6urq6urq6urq6urq6urq6s=",
+      "derived_key": "IjoaUTVohuIDqgB4sJz0vptq2px0IeWXULw2n8K/S5A=",
+      "nonce": "AAECAwQFBgcICQoL",
+      "associated_data": "aWQ9dmVjdG9yLTAwMwpmcm9tPWNhcm9sCnRvPWRhdmUKdGltZXN0YW1wPTIwMjYtMDQtMjBUMTI6MDA6MDJa",
+      "plaintext": "T2ZmR3JpZCBlbmQtdG8tZW5kIGVuY3J5cHRlZCBtZXNzYWdlIHRlc3QgdmVjdG9y",
+      "ciphertext": "X9spQAvRQpvQDjidJj4V3MiyqojtS++xlRhuUzLtjIy+wkbQWrofKeM0fJDXMI2R+qq6lZzoRKjj9QKGB2Wjvw=="
+    },
+    {
+      "name": "unicode_message",
+      "pairing_seed": "QkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkI=",
+      "derived_key": "bDfCqzNT4rI64TTrqO/vgmjVsmZULMC/dT1N7y2J/FE=",
+      "nonce": "3q2+796tvu/erb7v",
+      "associated_data": "aWQ9dmVjdG9yLTAwNApmcm9tPWV2ZQp0bz1mcmFuawp0aW1lc3RhbXA9MjAyNi0wNC0yMFQxMjowMDowM1o=",
+      "plaintext": "8J+UkiBzZWN1cmUgbWVzc2FnZSDwn5SR",
+      "ciphertext": "kAW0wPqQaApdVlRyHsfWOBGKYP8KYeKTaiaxGzT3dGlijt5wb2mSKg=="
+    }
+  ]
+}
